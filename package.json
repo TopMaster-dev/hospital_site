@@ -1,0 +1,13 @@
+{
+  "name": "kahoku-hospital-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "河北病院 公式サイト トップページ — レスポンシブ対応リニューアル版",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

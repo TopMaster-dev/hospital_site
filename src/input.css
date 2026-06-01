@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================================
+   河北病院サイト — 元デザインの質感を継承するためのカスタムスタイル
+   （Tailwind のユーティリティで表現しづらい「元画像テクスチャ」を再利用）
+   ========================================================================= */
+
+@layer base {
+  body {
+    /* 元サイトの上部ピンクフェード（back_01.jpg を repeat-x）を継承 */
+    background-color: theme('colors.kahoku.bg');
+    background-image: url('../img/back_01.jpg');
+    background-repeat: repeat-x;
+    background-position: left top;
+  }
+
+  /* スマホで横スクロールが出ないように画像はコンテナ内に収める */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@layer components {
+  /* 上部キャッチコピー帯・フッター帯：元の line_back.gif テクスチャを継承 */
+  .texture-bar {
+    background-image: url('../img/line_back.gif');
+    background-repeat: repeat;
+    background-position: left top;
+  }
+
+  /* 左サイドナビ（navi02）の各項目に付く三角アイコンを継承 */
+  .nav-item {
+    background-image: url('../img/icon_02.gif');
+    background-repeat: no-repeat;
+    background-position: 6px center;
+  }
+
+  /* ヘッダー右ユーティリティナビ（navi01）の矢印アイコンを継承 */
+  .util-item {
+    background-image: url('../img/icon_01.gif');
+    background-repeat: no-repeat;
+    background-position: left center;
+  }
+
+  /* お知らせ枠：内部スクロール（PCでも省スペースに） */
+  .news-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: theme('colors.kahoku.pink') transparent;
+  }
+  .news-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+  .news-scroll::-webkit-scrollbar-thumb {
+    background-color: theme('colors.kahoku.pink');
+    border-radius: 9999px;
+  }
+}

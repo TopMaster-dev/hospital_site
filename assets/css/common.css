@@ -1,0 +1,171 @@
+* {
+	margin: 0px;
+	padding: 0px;
+}
+	 
+body {
+	background-color: #fdf3f1;
+	background-image:  url("../images/back_01.jpg");
+	background-repeat: repeat-x;
+	background-position: left top;
+}
+
+#container {
+	width: 762px;
+	margin: 0px auto;
+	background-image: url(../images/back_02.gif);
+	background-repeat: repeat-y;
+	background-position: left top;
+	overflow:hidden;
+}
+
+#container:after {
+	content:"";
+	height:0;
+	display:block;
+	overflow:hidden;
+	clear: both;
+}
+
+* html #container {
+	height:1em;
+	overflow:visible;
+}
+
+#comment {
+	width: 760px;
+	height: 20px;
+	margin-right: 2px;
+	font-size: 13px;
+	color: #333333;
+	line-height: 150%;
+	background-image: url(../images/line_back.gif);
+	background-repeat: repeat-y;
+	background-position: left top;
+	text-align: center;
+}
+
+#header {
+	width: 760px;
+	height: 70px;
+	background-image: url(../images/header.jpg);
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+
+#navi01 {
+	font-size: 13px;
+	line-height: 150%;
+	margin-right: 10px;
+	float: right;
+}
+#navi01 ul {
+	margin: 5px 0px;
+}
+#navi01 ul li {
+	display: inline;
+	padding-left: 13px;
+	background-image: url(../images/icon_01.gif);
+	background-repeat: no-repeat;
+	background-position: left center;
+	list-style-type: none;
+}
+#navi01 ul li a {
+	color: #333333;
+	text-decoration: none;
+}
+#navi01 ul li a:hover {
+	color: #999999;
+	text-decoration: none;
+}
+
+#pan {
+	clear: both;
+	width: 750px;
+	margin: 10px 2px 10px 0px;
+	padding-left: 10px;
+}
+#pan p {
+	font-size: 13px;
+	color: #333333;
+	line-height: 150%;
+	border-left: 3px solid #f0baab;
+	text-indent: 2px;
+}
+
+#contents {
+	width: 740px;
+	margin-right: 2px;
+	margin-bottom: 10px;
+	padding: 0px 10px;
+}
+
+#navi02 {
+	width: 160px;
+	float: left;
+}
+#navi02 dl {
+	width: 158px;
+	margin: 0px 0px 10px;
+	font-size: 14px;
+	line-height: 150%;
+	border: 1px solid #f0baab;
+}
+#navi02 dl dt {
+	color: #ffffff;
+	background-color: #f0baab;
+	text-indent: 5px;
+}
+.dd {
+	padding: 3px 0px 3px 15px;
+	background-image: url(../images/icon_02.gif);
+	background-repeat: no-repeat;
+	background-position: 5px center;
+	border-bottom: 1px dotted #CCCCCC;
+}
+.ddlast {
+	padding:  3px 0px 3px 15px;
+	background-image: url(../images/icon_02.gif);
+	background-repeat: no-repeat;
+	background-position: 5px center;
+}
+#navi02 dl dd a {
+	color: #333333;
+	text-decoration: none;
+}
+#navi02 dl dd a:hover {
+	color: #FF9999;
+	text-decoration: none;
+}
+
+.gyouzi dt {
+	padding: 3px 0px 3px 15px;
+	background-image: url(../images/icon_04.gif);
+	background-repeat: no-repeat;
+	background-position: 5px center;
+	border-bottom: 1px dotted #CCCCCC;
+}
+
+.gyouzi dt a:hover {
+	color:#FFFFFF;
+}
+
+#content {
+	width: 570px;
+	float: right;
+}
+
+#footer {
+	width: 760px;
+	height: 15px;
+	margin-right: 2px;
+	font-size: 12px;
+	color: #333333;
+	line-height: 150%;
+	background-image: url(../images/line_back.gif);
+	background-repeat: repeat-y;
+	background-position: left top;
+	text-align: center;
+	border-bottom: 2px solid #CCCCCC;
+	clear:both;
+}

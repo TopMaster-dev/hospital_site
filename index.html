@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>河北病院は、大阪府寝屋川市にある、医療療養型病院です。</title>
+  <meta name="description" content="大阪府、寝屋川市にある河北病院は、介護医療、訪問リハビリテーションも兼ね備えた病院です">
+  <meta name="keywords" content="医療療養型,通所リハビリテーション,訪問看護,訪問リハビリテーション,河北病院,リハビリ,介護,長期入院,皮膚科,寝屋川　病院">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="font-sans text-kahoku-text antialiased">
+
+  <!-- ===== 上部キャッチコピー帯（元 #comment を継承） ===== -->
+  <div class="texture-bar text-center text-[13px] leading-relaxed text-kahoku-text py-1 px-2">
+    河北病院は、大阪府寝屋川市にある、医療療養型病院です。
+  </div>
+
+  <!-- ===== ヘッダー（元 #header / navi01 を継承し、SP用ハンバーガーを追加） ===== -->
+  <header class="bg-gradient-to-r from-white via-kahoku-bg to-[#fbe7e1] border-b border-kahoku-pink/60">
+    <div class="mx-auto max-w-site px-3 sm:px-4 flex items-center justify-between gap-2 py-3">
+      <!-- ロゴ（h1） -->
+      <h1 class="m-0 shrink-0">
+        <a href="index.html">
+          <img src="assets/img/rogo.gif" alt="医療法人河北会　河北病院"
+            class="h-12 sm:h-[60px] w-auto" width="300" height="70">
+        </a>
+      </h1>
+
+      <!-- PC用ユーティリティナビ（navi01） -->
+      <nav aria-label="ユーティリティメニュー" class="hidden lg:block">
+        <ul class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[13px]">
+          <li><a class="util-item pl-[13px] text-kahoku-text hover:text-kahoku-hover transition-colors" href="sitemap/index.html">サイトマップ</a></li>
+          <li><a class="util-item pl-[13px] text-kahoku-text hover:text-kahoku-hover transition-colors" href="employ/index.html">採用情報</a></li>
+          <li><a class="util-item pl-[13px] text-kahoku-text hover:text-kahoku-hover transition-colors" href="policy/index.html">個人情報保護法への姿勢</a></li>
+          <li><a class="util-item pl-[13px] text-kahoku-text hover:text-kahoku-hover transition-colors" href="otoiawase/index.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <!-- SP/タブレット用：電話とハンバーガー -->
+      <div class="flex items-center gap-2 lg:hidden">
+        <a href="tel:0728223663"
+          class="inline-flex items-center gap-1 rounded-full bg-kahoku-pink px-3 py-2 text-xs font-bold text-white shadow-sm active:scale-95 transition-transform">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 16.352V17.5a1.5 1.5 0 01-1.5 1.5H15c-7.18 0-13-5.82-13-13V3.5z" />
+          </svg>
+          電話
+        </a>
+        <button id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          class="inline-flex flex-col items-center justify-center gap-1 rounded-md border border-kahoku-pink bg-white px-3 py-2 text-kahoku-pink-dark">
+          <span class="sr-only">メニューを開く</span>
+          <span class="block h-0.5 w-6 bg-current transition-transform"></span>
+          <span class="block h-0.5 w-6 bg-current transition-opacity"></span>
+          <span class="block h-0.5 w-6 bg-current transition-transform"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== SP/タブレット用 オフキャンバスメニュー（navi01 + navi02 を集約） ===== -->
+  <div id="menu-overlay" class="fixed inset-0 z-40 hidden bg-black/40 lg:hidden"></div>
+  <nav id="mobile-menu" aria-label="メインメニュー"
+    class="fixed inset-y-0 right-0 z-50 hidden w-[85%] max-w-xs translate-x-full overflow-y-auto bg-white shadow-2xl transition-transform duration-300 lg:hidden">
+    <div class="flex items-center justify-between border-b border-kahoku-pink/50 bg-kahoku-bg px-4 py-3">
+      <span class="font-bold text-kahoku-pink-dark">メニュー</span>
+      <button id="menu-close" type="button" class="rounded-md p-1 text-kahoku-text hover:bg-kahoku-bg" aria-label="メニューを閉じる">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M6 18L18 6" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- 共通リンク（navi01） -->
+    <ul class="border-b border-gray-100 py-2 text-sm">
+      <li><a class="block px-4 py-2 hover:bg-kahoku-bg" href="sitemap/index.html">サイトマップ</a></li>
+      <li><a class="block px-4 py-2 hover:bg-kahoku-bg" href="employ/index.html">採用情報</a></li>
+      <li><a class="block px-4 py-2 hover:bg-kahoku-bg" href="policy/index.html">個人情報保護法への姿勢</a></li>
+      <li><a class="block px-4 py-2 hover:bg-kahoku-bg" href="otoiawase/index.html">お問い合わせ</a></li>
+    </ul>
+
+    <!-- 詳細ナビ（navi02）をアコーディオン化 -->
+    <div class="py-2 text-sm">
+      <details class="group border-b border-gray-100">
+        <summary class="flex cursor-pointer items-center justify-between bg-kahoku-pink px-4 py-2 font-bold text-white">
+          診療・診察について
+          <span class="transition-transform group-open:rotate-180">▾</span>
+        </summary>
+        <ul class="py-1">
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="nyuin/index.html">入院・外来のご案内</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="time/index.html">外来の時間表</a></li>
+        </ul>
+      </details>
+      <details class="group border-b border-gray-100">
+        <summary class="flex cursor-pointer items-center justify-between bg-kahoku-pink px-4 py-2 font-bold text-white">
+          河北病院について
+          <span class="transition-transform group-open:rotate-180">▾</span>
+        </summary>
+        <ul class="py-1">
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="rinen/index.html">基本理念・基本方針</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="guideline/index.html">医療安全管理指針</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="guideline_nosocomial/index.html">院内感染対策指針</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="gaiyou/index.html">病院の概要</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="gaiyou/shisetsu-kijyun.html">施設基準等</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="gaiyou/hiyou.html">保険外費用について</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="action_plan/index.html">一般事業主行動計画</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="access/index.html">マップと交通</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="shinryouka/index.html">診療科の紹介</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="map/index.html">病院見取り図と写真</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="k_iryou/index.html">医療療養病棟</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="k_ippan/index.html">一般病棟(障害者病棟)</a></li>
+        </ul>
+      </details>
+      <details class="group border-b border-gray-100">
+        <summary class="flex cursor-pointer items-center justify-between bg-kahoku-pink px-4 py-2 font-bold text-white">
+          在宅サービスについて
+          <span class="transition-transform group-open:rotate-180">▾</span>
+        </summary>
+        <ul class="py-1">
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="k_rehabilitation_tuusyo/index.html">通所リハビリテーション</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="k_kyotaku/index.html">居宅療養管理指導</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="k_houmon/index.html">訪問看護のご案内</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="k_rehabilitation_houmon/index.html">訪問リハビリテーション</a></li>
+        </ul>
+      </details>
+      <details class="group border-b border-gray-100">
+        <summary class="flex cursor-pointer items-center justify-between bg-kahoku-pink px-4 py-2 font-bold text-white">
+          関連施設について
+          <span class="transition-transform group-open:rotate-180">▾</span>
+        </summary>
+        <ul class="py-1">
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="smile/index.html">住宅型有料老人ホーム スマイル</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="itaku/index.html">居宅介護支援事業所　かほく</a></li>
+          <li><a class="block px-6 py-2 hover:bg-kahoku-bg" href="houmon/index.html">訪問介護ステーション　かほく</a></li>
+          <li><span class="block px-6 py-2 text-gray-500">リハビリデイ河北</span></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <!-- ===== パンくず（元 #pan を継承） ===== -->
+  <div class="mx-auto max-w-site px-3 sm:px-4 mt-3">
+    <p class="border-l-[3px] border-kahoku-pink pl-2 text-[13px] text-kahoku-text">河北病院TOP</p>
+  </div>
+
+  <!-- ===== メインレイアウト（元 #contents を継承：左ナビ + コンテンツ） ===== -->
+  <div class="mx-auto max-w-site px-3 sm:px-4 my-4 lg:grid lg:grid-cols-[180px_1fr] lg:gap-6">
+
+    <!-- 左サイドナビ（navi02）：PCのみ表示。SP/タブレットはハンバーガーへ集約 -->
+    <aside class="hidden lg:block" aria-label="サイトナビゲーション">
+      <!-- 診療・診察について -->
+      <dl class="mb-3 overflow-hidden rounded-sm border border-kahoku-pink text-sm leading-relaxed">
+        <dt class="bg-kahoku-pink px-2 py-0.5 font-bold text-white">診療・診察について</dt>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="nyuin/index.html">入院・外来のご案内</a></dd>
+        <dd class="nav-item pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="time/index.html">外来の時間表</a></dd>
+      </dl>
+      <!-- 河北病院について -->
+      <dl class="mb-3 overflow-hidden rounded-sm border border-kahoku-pink text-sm leading-relaxed">
+        <dt class="bg-kahoku-pink px-2 py-0.5 font-bold text-white">河北病院について</dt>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="rinen/index.html">基本理念・基本方針</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="guideline/index.html">医療安全管理指針</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="guideline_nosocomial/index.html">院内感染対策指針</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="gaiyou/index.html">病院の概要</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="gaiyou/shisetsu-kijyun.html">施設基準等</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="gaiyou/hiyou.html">保険外費用について</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="action_plan/index.html">一般事業主行動計画</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="access/index.html">マップと交通</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="shinryouka/index.html">診療科の紹介</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="map/index.html">病院見取り図と写真</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="k_iryou/index.html">医療療養病棟</a></dd>
+        <dd class="nav-item pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="k_ippan/index.html">一般病棟(障害者病棟)</a></dd>
+      </dl>
+      <!-- 在宅サービスについて -->
+      <dl class="mb-3 overflow-hidden rounded-sm border border-kahoku-pink text-sm leading-relaxed">
+        <dt class="bg-kahoku-pink px-2 py-0.5 font-bold text-white">在宅サービスについて</dt>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="k_rehabilitation_tuusyo/index.html">通所リハビリテーション</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="k_kyotaku/index.html">居宅療養管理指導</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="k_houmon/index.html">訪問看護のご案内</a></dd>
+        <dd class="nav-item pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="k_rehabilitation_houmon/index.html">訪問リハビリテーション</a></dd>
+      </dl>
+      <!-- 関連施設について -->
+      <dl class="mb-3 overflow-hidden rounded-sm border border-kahoku-pink text-sm leading-relaxed">
+        <dt class="bg-kahoku-pink px-2 py-0.5 font-bold text-white">関連施設について</dt>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="smile/index.html">住宅型有料老人ホーム スマイル</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="itaku/index.html">居宅介護支援事業所　かほく</a></dd>
+        <dd class="nav-item border-b border-dotted border-gray-300 pl-[18px]"><a class="block py-1 pr-1 text-kahoku-text hover:text-kahoku-hover" href="houmon/index.html">訪問介護ステーション　かほく</a></dd>
+        <dd class="nav-item pl-[18px]"><span class="block py-1 pr-1 text-gray-500">リハビリデイ河北</span></dd>
+      </dl>
+    </aside>
+
+    <!-- メインコンテンツ（元 #content を継承） -->
+    <main>
+      <!-- キャッチ画像 -->
+      <div class="overflow-hidden rounded-md shadow-sm">
+        <img src="assets/img/imgcatch.jpg"
+          alt="愛といたわりをモットーに、キュア（治療）とケア（介護）を笑顔とともに提供します。 医療法人河北会 河北病院"
+          class="w-full" width="570" height="192">
+      </div>
+
+      <div class="mt-4 grid grid-cols-1 lg:grid-cols-[1fr_190px] gap-4 lg:gap-6">
+
+        <!-- 左：施設写真・クイックリンク・お知らせ（元 #left を継承） -->
+        <div>
+          <!-- 施設外観 + 連絡先（SP向けにタップ発信を追加） -->
+          <figure class="overflow-hidden rounded-md shadow-sm">
+            <img src="assets/img/kahoku2019.jpg" alt="医療法人河北会　河北病院" class="w-full">
+          </figure>
+          <div class="mt-2 flex flex-col gap-2 rounded-md border border-kahoku-pink bg-white p-3 sm:flex-row sm:items-center sm:justify-between">
+            <p class="text-sm leading-relaxed">
+              〒572-0085<br>大阪府寝屋川市河北東町19番1号
+            </p>
+            <a href="tel:0728223663"
+              class="inline-flex items-center justify-center gap-2 rounded-md bg-kahoku-pink px-4 py-2 font-bold text-white shadow-sm hover:bg-kahoku-pink-dark transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 16.352V17.5a1.5 1.5 0 01-1.5 1.5H15c-7.18 0-13-5.82-13-13V3.5z" />
+              </svg>
+              072-822-3663
+            </a>
+          </div>
+
+          <!-- クイックリンク（元 #left ul を継承） -->
+          <ul class="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-3">
+            <li>
+              <a href="time/index.html" title="外来の時間表"
+                class="block rounded-sm bg-gradient-to-b from-[#f7d3c9] to-kahoku-pink px-3 py-2 text-center text-sm font-bold text-kahoku-text shadow-sm hover:text-white transition-colors">外来の時間表</a>
+            </li>
+            <li>
+              <a href="access/index.html" title="地図・交通のご案内"
+                class="block rounded-sm bg-gradient-to-b from-[#f7d3c9] to-kahoku-pink px-3 py-2 text-center text-sm font-bold text-kahoku-text shadow-sm hover:text-white transition-colors">地図・交通のご案内</a>
+            </li>
+            <li>
+              <a href="visitor/index.html" title="お見舞に来られる方へ"
+                class="block rounded-sm bg-gradient-to-b from-[#f7d3c9] to-kahoku-pink px-3 py-2 text-center text-sm font-bold text-kahoku-text shadow-sm hover:text-white transition-colors">お見舞に来られる方へ</a>
+            </li>
+          </ul>
+
+          <!-- お知らせ（元 #left の oshirase 見出し + news.php iframe を継承・進化） -->
+          <section class="mt-6" aria-labelledby="news-heading">
+            <h2 id="news-heading" class="m-0">
+              <img src="assets/img/oshirase.gif" alt="お知らせ" class="h-[30px] w-auto" width="380" height="30">
+            </h2>
+            <!--
+              元サイトは <iframe src="news.php"> で動的にお知らせを表示していました。
+              サーバー側 news.php の出力を、以下の <ul id="news-list"> 内に流し込む想定です。
+              （静的表示でもレスポンシブに崩れないよう枠を用意。下記はサンプル項目）
+            -->
+            <div class="news-scroll mt-2 max-h-[250px] overflow-y-auto rounded-md border border-kahoku-pink bg-white">
+              <ul id="news-list" class="divide-y divide-dotted divide-gray-300 text-sm">
+                <li class="flex flex-col gap-0.5 px-3 py-2 sm:flex-row sm:gap-3">
+                  <time class="shrink-0 text-kahoku-pink-dark" datetime="2024-12-27">2024.12.27</time>
+                  <span>年末年始の外来診療についてのお知らせ</span>
+                </li>
+                <li class="flex flex-col gap-0.5 px-3 py-2 sm:flex-row sm:gap-3">
+                  <time class="shrink-0 text-kahoku-pink-dark" datetime="2024-04-01">2024.04.01</time>
+                  <span>ホームページをリニューアルいたしました。</span>
+                </li>
+                <li class="flex flex-col gap-0.5 px-3 py-2 sm:flex-row sm:gap-3">
+                  <time class="shrink-0 text-kahoku-pink-dark" datetime="2024-03-01">2024.03.01</time>
+                  <span>面会に関するご案内を更新しました。</span>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </div>
+
+        <!-- 右：バナーリンク（元 #right を継承） -->
+        <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-1">
+          <a class="block overflow-hidden rounded-md shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+            href="https://kmnet.or.jp" target="_blank" rel="noopener">
+            <img src="assets/img/kitakawachi.jpg" alt="地域医療連携推進法人北河内メディカルネットワーク" class="w-full">
+          </a>
+          <a class="block overflow-hidden rounded-md shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+            href="employ/index.html">
+            <img src="assets/img/naba_saiyou.jpg" alt="採用情報" class="w-full">
+          </a>
+          <a class="block overflow-hidden rounded-md shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+            href="/school/index.html" target="_blank" rel="noopener">
+            <img src="assets/img/2019924.jpg" alt="介護職員初任者研修事業" class="w-full">
+          </a>
+          <a class="block overflow-hidden rounded-md shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+            href="hoiku/index.html">
+            <img src="assets/img/bana_hoiku.jpg" alt="院内保育施設スマイルキッズ情報" class="w-full">
+          </a>
+          <a class="block overflow-hidden rounded-md shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+            href="genki/index.html">
+            <img src="assets/img/bana_kenshin.jpg" alt="特定健診" class="w-full">
+          </a>
+          <a class="block overflow-hidden rounded-md shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+            href="https://www.cahocu-clinic.com/" target="_blank" rel="noopener">
+            <img src="assets/img/clinic.jpg" alt="河北クリニック" class="w-full">
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ===== フッター（元 #footer を継承） ===== -->
+  <footer class="texture-bar mt-6 border-b-2 border-gray-300 py-2 text-center text-xs text-kahoku-text">
+    <p>Copyright (C) 2006 Kahoku Hospital. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ページ先頭へ戻る（SP向けの導線を追加） -->
+  <button id="to-top" type="button" aria-label="ページの先頭へ戻る"
+    class="fixed bottom-4 right-4 z-30 hidden h-11 w-11 items-center justify-center rounded-full bg-kahoku-pink text-white shadow-lg transition-opacity hover:bg-kahoku-pink-dark">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+      <path fill-rule="evenodd" d="M10 17a1 1 0 01-1-1V6.414L5.707 9.707a1 1 0 01-1.414-1.414l5-5a1 1 0 011.414 0l5 5a1 1 0 01-1.414 1.414L11 6.414V16a1 1 0 01-1 1z" clip-rule="evenodd" />
+    </svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
