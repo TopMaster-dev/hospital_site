@@ -1,0 +1,8 @@
+# Vercel へアップロードしない（実行時に不要な開発用ファイル）
+node_modules
+src
+package.json
+package-lock.json
+tailwind.config.js
+.gitignore
+README.md
